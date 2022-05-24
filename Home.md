@@ -2,6 +2,7 @@
 # 소개
 
 # Tesseract OCR
+## Tesseract-OCR이란
 Tesseract OCR은 아파치 라이선스에 따라 사용할 수 있는 오픈소스 엔진이다.  
 
 -https://github.com/tesseract-ocr/tesseract
