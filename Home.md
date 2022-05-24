@@ -16,7 +16,7 @@ https://github.com/tesseract-ocr/tessdata 의 학습데이터를 추가하여 �
 ## 설정 방법
 
 파이썬 라이브러리 설치 경로인 site-packages파일에 pytesseract-0.3.9.dist-info와 pytesseract파일 추가하거나  
-CMD에서 "pip install pytesseract"를 입력한다.
+CMD에"pip install pytesseract"를 입력한다. 
 
 
 
