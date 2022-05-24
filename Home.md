@@ -5,7 +5,7 @@
 Tesseract OCR은 아파치 라이선스에 따라 사용할 수 있는 오픈소스 엔진이다.  
 이 엔진은 학습 데이터를 기반으로 학습해 작동하는데 레거시 시스템과 LSTM 신경망을 기반으로 한 모델이 있다.  
 Tesseract_ocr파일에는 Windows용 Tesseract와 훈련된 학습데이터가 들어있고 기존 데이터에 
-https://github.com/tesseract-ocr/tessdata 를 사용해 데이터를 추가했다. 
+https://github.com/tesseract-ocr/tessdata 의 학습데이터를 사용해 데이터를 추가했다. 
 
 
 
