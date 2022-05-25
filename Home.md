@@ -46,8 +46,6 @@ Tesseract_ocr 파일 다운로드
 
 ![tts1](https://user-images.githubusercontent.com/102271636/170234433-7187197d-3c13-45e0-8317-52aa2da60dc6.PNG)
 
-# OPEN CV 
-
 # License
 
     The code in this repository is licensed under the Apache License, Version 2.0 (the "License");
