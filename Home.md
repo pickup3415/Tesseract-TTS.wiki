@@ -13,6 +13,9 @@ Tesseract OCR은 아파치 라이선스에 따라 사용할 수 있는 오픈소
 Tesseract_ocr 파일에는 Windows용 Tesseract와 훈련된 학습데이터가 들어있고 기존의 데이터에  
 https://github.com/tesseract-ocr/tessdata 의 학습데이터를 추가하여 정확도를 높였다. 
 
+
+
+
 ## 설정 방법
 
 Tesseract_ocr 파일 다운로드  
@@ -22,7 +25,11 @@ Tesseract_ocr 파일 다운로드
 - 파이썬 라이브러리 설치 경로인 site-packages파일에 pytesseract-0.3.9.dist-info와 pytesseract파일 추가 
 - CMD에 "pip install pytesseract"를 입력
 
+## 대상 사진
+![s1](https://user-images.githubusercontent.com/102271636/170232010-ac956e47-b30e-4526-a6fb-3ea39f00f34e.PNG)
 
+## 실행 후
+![s2](https://user-images.githubusercontent.com/102271636/170232108-c2cab46e-a3d4-4150-abab-aac86983e31a.PNG)
 
 # TTS
 
