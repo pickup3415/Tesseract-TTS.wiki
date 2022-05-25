@@ -15,9 +15,7 @@ https://github.com/tesseract-ocr/tessdata 의 학습데이터를 추가하여 �
 
 ## 실행 
 
-![OCR캡처](https://user-images.githubusercontent.com/102271636/170233669-8fd598d3-e652-4392-a378-955d904fcf39.PNG)
-
-
+![OCR1](https://user-images.githubusercontent.com/102271636/170234987-7fc3255c-ef09-4b98-84a1-e22eaa37ee1f.PNG)
 
 
 ## 설정 방법
