@@ -25,11 +25,6 @@ Tesseract_ocr 파일 다운로드
 - 파이썬 라이브러리 설치 경로인 site-packages파일에 pytesseract-0.3.9.dist-info와 pytesseract파일 추가 
 - CMD에 "pip install pytesseract"를 입력
 
-## 대상 사진
-![s1](https://user-images.githubusercontent.com/102271636/170232010-ac956e47-b30e-4526-a6fb-3ea39f00f34e.PNG)
-
-## 실행 후
-![s2](https://user-images.githubusercontent.com/102271636/170232108-c2cab46e-a3d4-4150-abab-aac86983e31a.PNG)
 
 # TTS
 
