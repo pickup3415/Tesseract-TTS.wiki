@@ -13,6 +13,10 @@ Tesseract OCR은 아파치 라이선스에 따라 사용할 수 있는 오픈소
 Tesseract_ocr 파일에는 Windows용 Tesseract와 훈련된 학습데이터가 들어있고 기존의 데이터에  
 https://github.com/tesseract-ocr/tessdata 의 학습데이터를 추가하여 정확도를 높였다. 
 
+## 실행 
+
+![OCR캡처](https://user-images.githubusercontent.com/102271636/170233669-8fd598d3-e652-4392-a378-955d904fcf39.PNG)
+
 
 
 
