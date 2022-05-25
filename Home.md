@@ -43,6 +43,10 @@ Tesseract_ocr 파일 다운로드
 - 파이썬 라이브러리 설치 경로인 site-packages파일에 gtts와 gTTS-2.2.4.dist-info파일을 추가
 - CMD에 "pip install gTTS"를 입력
 
+## 실행
+
+![tts1](https://user-images.githubusercontent.com/102271636/170234433-7187197d-3c13-45e0-8317-52aa2da60dc6.PNG)
+
 # OPEN CV 
 
 
